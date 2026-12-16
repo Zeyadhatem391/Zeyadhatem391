@@ -7,7 +7,7 @@
 <table align="center" border="0">
   <tr>
     <td align="center" width="42%">
-      <img src="assets/profile-dots.png" alt="Zeyad Hatem" width="320" />
+      <img src="https://res.cloudinary.com/hnmpedxc/image/upload/v1792155144/Portfolio.jpg" alt="Zeyad Hatem" width="320" />
     </td>
     <td align="left" width="58%">
       <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF2D55&vCenter=true&width=460&lines=Hi,+I'm+Zeyad+Hatem+👋;MERN+Stack+Developer;React+|+Next.js+|+Node.js+|+MongoDB;Building+Scalable+Apps+💻;Always+Learning+🚀" alt="Typing SVG" />
