@@ -16,7 +16,6 @@
       🧑‍💻 I build fast, responsive &amp; accessible web apps<br/>
       ⚙️ I create REST APIs with <b>Node.js, Express &amp; MongoDB</b><br/>
       🌍 Based in <b>Mansoura, Egypt</b><br/>
-      📫 Open to <b>junior / internship</b> opportunities
       <br/><br/>
       <a href="https://zeyadhatem.vercel.app"><img src="https://img.shields.io/badge/Portfolio-FF1744?style=for-the-badge&logo=vercel&logoColor=white" /></a>
       <a href="https://www.linkedin.com/in/zeyad-hatem-b95034340"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
